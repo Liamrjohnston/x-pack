@@ -7,3 +7,4 @@
 5. Do not copy another person's post. Learn the structure, write new words.
 6. Drafts only. Nothing is posted, scheduled or sent unless the user says to post that exact text.
 7. If you could not check something, say "not checked" in the hand-back.
+8. Keep the hand-back short. The draft comes first, ready to paste. Under it, five short lines at most: the character count, what is missing, and anything the user has to decide. Share scores and check results only when the skill asks for them or the user does.

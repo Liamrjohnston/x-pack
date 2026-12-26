@@ -19,7 +19,7 @@ A post needs one true thing from the user's real work: a result, a mistake, a nu
 6. Now write the first line. It can only promise what the body delivers. Run `x-hook` if you want options.
 
 ## 4. Fit it to X
-- Count the weighted characters. Over 280 on a standard plan: drop whole points until it fits, keeping the strongest two or three. Never squeeze sentences into clipped fragments to save characters; a post that reads like a telegram does not sound like a person. If everything matters, ask if they have a paid plan for a long post, or make it a thread.
+- Count the weighted characters. Over 280 on a standard plan: drop whole points until it fits, keeping the strongest two or three. Never squeeze sentences into clipped fragments to save characters; a post that reads like a telegram does not sound like a person. The same goes for putting every sentence on its own line: join the ones that belong together. If everything matters, ask if they have a paid plan for a long post, or make it a thread.
 - The first line must make sense to a stranger.
 - A link may sit in the post. Lead with the value.
 - No hashtags unless their voice sheet shows they use them. No tags to bait big accounts.
